@@ -1,4 +1,5 @@
 # ECommerce Platform NEXT / REACT / TypeScript
+[![CI](https://github.com/Chucho-Kun/next-ferredip/actions/workflows/ci.yml/badge.svg)](https://github.com/Chucho-Kun/next-ferredip/actions/workflows/ci.yml)
 ECommerce Platform - Specializing in the sale of tools from different brands and categories, it features a Mercado Pago payment gateway, a PostgreSQL database (railway.com) + Next JS + React + Node - (Full-Stack CRUD Application)
 ## 🚀 Tech Stack
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)

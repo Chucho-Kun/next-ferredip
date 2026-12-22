@@ -12,7 +12,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "node --import tsx --test src/utils/*.test.ts"
   },
   "dependencies": {
     "@mercadopago/sdk-react": "^1.0.7",
@@ -56,6 +58,7 @@
     "sharp": "^0.35.3",
     "tailwindcss": "^4",
     "ts-jest": "^29.4.11",
+    "tsx": "^4.22.3",
     "typescript": "^5"
   }
 }
